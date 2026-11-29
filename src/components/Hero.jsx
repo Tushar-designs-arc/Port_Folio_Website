@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowDownRight } from "lucide-react";
-import Profile_Image from "../images/image_1.jpg";
+import Profile_Image from "../images/Profile_Image.jpg";
 
 const rise = {
     hidden: { opacity: 0, y: 20 },
@@ -62,7 +62,7 @@ export default function Hero() {
                             variants={rise}
                             className="max-w-2xl text-base sm:text-lg text-[#a0a6a4] leading-relaxed mb-8"
                         >
-                            Building full-stack web applications with React, Node.js, Express, and MongoDB. I focus on creating well structured APIs, responsive interfaces, and practical products that solve real problems.
+                            Full-Stack Web Developer with hands-on work experience in React, Node.js, Express, and MongoDB (Compass & Atlas). I focus on creating well structured APIs, responsive interfaces, and practical products that solve real problems.
                         </motion.p>
 
                         {/* Rounded Pill CTA Buttons */}

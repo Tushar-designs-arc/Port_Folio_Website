@@ -13,7 +13,7 @@ const Reveal = ({ children, delay = 0 }) => (
 
 /* Right-Side's Stats */
 const stats = [
-    { label: 'Focus', value: 'Full-Stack Web Apps.' },
+    { label: 'Focus', value: 'Full-Stack Web Dev.' },
     { label: 'Status', value: 'Open to Internships' },
     { label: 'Based in', value: 'Alwar, Rajasthan' }
 ];
@@ -35,16 +35,23 @@ const About2 = () => {
                 <div className="flex flex-col gap-10 pt-12 lg:flex-row lg:items-center lg:justify-between">
                     <div className='flex-1 space-y-6 max-w-4xl'>
                         <Reveal delay={0.08}>
-                            <p className='text-3xl leading-[2.3rem] text-white'>
-                                I'm a Computer Science undergraduate at {' '}
+                            <p className='text-2xl leading-[2.3rem] text-white'>
+                                I'm a Full-Stack MERN Developer & Computer Science undergraduate at {' '}
                                 <span className='text-[#c7ea18]'>Manipal University Jaipur</span>,
-                                building fluent, full-stack products with the MERN stack.
-                            </p>
+                                with work experience in building user-friendly & responsive interfaces using MERN stack.
+                                </p>
+
+                            {/* <p className='text-3xl leading-[2.3rem] text-white'>
+                                Full-Stack MERN Developer & Computer Science Undergraduate at {' '}
+                                <span className='text-[#c7ea18]'>Manipal University Jaipur</span>
+                            </p> */}
                         </Reveal>
 
                         <Reveal delay={0.14}>
-                            <p className='text-lg leading-relaxed text-[#8b9290]'>
-                                I enjoy turning ideas into reliable web experiences — from responsive React interfaces to clean REST APIs and database-backed applications. Each project helps me strengthen my engineering fundamentals.
+                            <p className='text-md leading-relaxed text-[#8b9290]'>
+                                I'm a Computer Science undergraduate with hands-on experience in building responsive, full-stack web applications using the MERN stack (MongoDB, Express.js, React, & Node.js). Experienced in designing RESTful APIs, integrating third-party services, and implementing real-world features like EmailJS and AI-driven RAG chatbots. Skilled in writing clean, modular code with React, Tailwind CSS, JavaScript, and C++, with a solid background in software engineering fundamentals and version control using Git/GitHub.
+
+                                {/* enjoy turning ideas into reliable web experiences — from responsive React interfaces to clean REST APIs and database-backed applications. Each project helps me strengthen my engineering fundamentals. */}
                             </p>
                         </Reveal>
                     </div>

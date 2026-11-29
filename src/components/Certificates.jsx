@@ -3,28 +3,38 @@ import { motion, AnimatePresence } from "framer-motion";
 import { IoClose } from "react-icons/io5";
 import { FaAward } from "react-icons/fa";
 import { ExternalLink } from "lucide-react";
-import certImg from '../images/Screenshot.png';
-import certImg2 from '../images/3.jfif'
+import certImg_1 from '../images/certImg_1.jpeg';
+import certImg_2 from '../images/certImg_2.png';
+import certImg_3 from '../images/certImg_3.png';
 import { resolveImage } from '../data/portfolioData';
 
 const certifs = [
     {
         sr: "01",
-        name: "Full-Stack Web Development",
-        desc: "Self-paced / Project-based",
-        year: "2025",
-        image: certImg,
+        name: "Professional Software Development Training Program",
+        organization: "TIPS-G Alwar / RNS IT-Solutions",
+        year: "Jun. 2026",
+        image: certImg_1,
         description:
-            "Completed a comprehensive self-paced Full-Stack Web Development program covering the MERN stack (MongoDB, Express.js, React.js, Node.js). The curriculum included building RESTful APIs, designing responsive UIs with Tailwind CSS, and deploying full-stack applications. Earned upon finishing multiple hands-on projects including a movie review platform and a library management system.",
+            "A professional 2 years hands-on experience software development program covering core programming, full-stack web development (React.js, Tailwind CSS, Node.js, Express.js, MongoDB, Authentication, Collaboration, and Deployment) with real-world client projects.",
     },
     {
         sr: "02",
-        name: "Data Structures & Algorithms",
-        desc: "Coursework",
-        year: "2025",
-        image: certImg2,
+        name: "Generative AI Mastermind",
+        organization: "Issued by Outskill",
+        year: "Mar. 2026",
+        image: certImg_2,
         description:
-            "Completed university coursework in Data Structures & Algorithms as part of the Computer Science undergraduate program at Manipal University Jaipur. Topics covered included arrays, linked lists, trees, graphs, sorting algorithms, and dynamic programming — with practical implementation in C++.",
+            "A generative AI course focusing on practical prompt engineering, mastering AI tools & platforms for image & video genration, content writing, video editing, vibe coding, and using AI platforms for research & study purposes.",
+    },
+    {
+        sr: "03",
+        name: "Git & GitHub Version Control",
+        organization: "Issued by CodeChef",
+        year: "Jan. 2026",
+        image: certImg_3,
+        description:
+            "A comprehensive course of version control systems, covering Git & GitHub fundamentals and workflows, repositories, commits, command-line workflows, branching, merging, managing team projects and resolving merge conflicts, pull requests, cloning & forking, stack, rebase, cherry-picking commits, leveraging GitHub for project hosting and collaborative software development.",
     },
 ];
 
@@ -144,9 +154,9 @@ export default function Certificates() {
                                 </motion.span>
                             </div>
 
-                            {/* Right: desc + year */}
+                            {/* Right: organization + year */}
                             <div className="flex flex-shrink-0 items-center gap-6 text-sm">
-                                <span className="hidden sm:block text-[#8b9290]">{c.desc}</span>
+                                <span className="hidden sm:block text-[#8b9290]">{c.organization}</span>
                                 <span className="font-mono text-[#c7ea18]">{c.year}</span>
                             </div>
                         </motion.div>
@@ -159,6 +169,7 @@ export default function Certificates() {
                 {selected && (
                     <motion.div
                         className="v2-cert-backdrop"
+                        data-lenis-prevent="true"
                         variants={backdropVariants}
                         initial="hidden"
                         animate="visible"
@@ -172,11 +183,13 @@ export default function Certificates() {
                         {/* Panel — stop propagation so clicks inside don't close */}
                         <motion.div
                             className="v2-cert-panel"
+                            data-lenis-prevent="true"
                             variants={panelVariants}
                             initial="hidden"
                             animate="visible"
                             exit="exit"
                             onClick={(e) => e.stopPropagation()}
+                            onWheel={(e) => e.stopPropagation()}
                         >
                             {/* Close button */}
                             <button
@@ -192,7 +205,7 @@ export default function Certificates() {
                                 <span className="v2-cert-modal-sr">{selected.sr} /</span>
                                 <h2 id="certificate-modal-title" className="v2-cert-modal-title">{selected.name}</h2>
                                 <p className="v2-cert-modal-meta">
-                                    {selected.desc} &nbsp;·&nbsp; {selected.year}
+                                    {selected.organization} &nbsp;·&nbsp; {selected.year}
                                 </p>
                             </div>
 

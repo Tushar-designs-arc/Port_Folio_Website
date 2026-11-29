@@ -869,7 +869,7 @@ textarea.v2-input {
 }
 
 .v2-w3-desc {
-  font-size: 1.05rem;
+  font-size: 0.85rem;
   line-height: 1.7;
   color: #9aa3a0;
   margin-bottom: 1.75rem;
@@ -985,6 +985,12 @@ textarea.v2-input {
   box-shadow: 0 4px 20px rgba(199, 234, 24, 0.3);
 }
 
+@media (max-width: 1024px) {
+  .top-bar {
+    display: none;
+  }
+}
+
 /* Mobile responsive refinements */
 @media (max-width: 767px) {
   .v2-w3-list {
@@ -1051,6 +1057,7 @@ textarea.v2-input {
 
   .v2-cert-panel {
     max-height: 88vh;
+    max-height: 88dvh;
     padding: 2rem 1.25rem;
   }
 
@@ -1064,6 +1071,7 @@ textarea.v2-input {
 }
 
 @media (max-width: 420px) {
+
   .v2-w3-btn-repo,
   .v2-w3-btn-live {
     flex: 1 1 100%;

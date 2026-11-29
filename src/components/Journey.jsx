@@ -13,22 +13,21 @@ const Reveal = ({ children, delay = 0 }) => (
 
 const experience = [
     {
-        title: "TIPS-G Alwar Software Developer Trainee Program",
-        period: "2024 – 2026 · Project-based development",
+        title: "Software Development & AI Trainee",
+        period: "2024 – 2026 · TIPS-G Alwar (RNS IT-Solutions)",
         points: [
-            "Built full-stack applications using React, Node.js, Express, and MongoDB",
-            "Developed RESTful APIs and implemented CRUD-based functionality",
-            "Strengthened problem-solving and DSA skills through practical development",
+            "Completed intensive practical training in core web development, version control (Git/GitHub), data structures, and MERN stack engineering.",
+            "Collaborated with cross-functional teams under industry experts to build, optimize, and secure client and institutional web applications.",
+            "Implemented advanced features including EmailJS integrations, Docker-ready code structures, and Google AI Studio API integrations with RAG architecture.",
         ],
         active: true,
     },
     {
         title: "Open to Internships",
-        period: "2024 – Present · Actively Seeking",
+        period: "Sept. 2026 – Present · Actively Seeking",
         points: [
-            "Collaborated on web development projects in online environments",
-            "Built responsive interfaces with a focus on usability and clean UI",
-            "Worked on real-world web projects and practical application features",
+            "Seeking opportunities to contribute to real-world projects, enhance skills, and gain practical experience in software development.",
+            "Open to internships in web development, software engineering, and related fields to apply knowledge and learn from industry professionals.",
         ],
         active: true,
     },
@@ -36,9 +35,18 @@ const experience = [
 
 const education = [
     {
-        title: "BCA · Software Development",
-        place: "Manipal University Jaipur",
-        period: "2024 – 2027",
+        title: "Senior Secondary Education",
+        desc: "12th - Science (PCB)",
+        place: "Alwar, Rajasthan",
+        period: "Completion: April 2024",
+        active: true,
+    },
+    {
+        title: "Higher Education",
+        // subtitle: "BCA · Software Development",
+        desc: "Bachelor of Computer Applications (BCA)",
+        place: "Manipal University Jaipur • 2024 – 2027",
+        focus: "Computer Applications, Software Engineering, Database Systems, Data Structures & Algorithms.",
         active: true,
     },
     {
@@ -101,10 +109,21 @@ export default function Journey() {
                                             <span className="flex-1 w-px bg-[#242827]" />
                                         )}
                                     </div>
-                                    <div className="pb-6 leading-[25px]">
-                                        <h3 className="font-semibold text-[#e5e7e6] text-[1.2rem]">{item.title}</h3>
-                                        <p className="mt-1 text-sm text-[#c7ea18] text-[0.95rem]">{item.place}</p>
-                                        <p className="mt-0.5 text-xs text-[#8b9290] font-mono text-[0.75rem]">{item.period}</p>
+                                    <div className="pb-6 leading-[20px]">
+                                        <p className="text-[#e5e7e6] font-semibold text-[1.4rem]">{item.title}</p>
+                                        <p className="text-[#c7ea18] text-md mt-3">{item.desc}</p>
+                                        {item.period && (
+                                            <>
+                                                <p className="text-[#8b9290] text-[0.75rem] font-mono mt-2">{item.period}</p>
+                                                <p className="text-[#8b9290] text-[0.75rem] font-mono">{item.place}</p>
+                                            </>
+                                        )}
+                                        {item.place && !item.period && (
+                                            <p className="text-[#8b9290] text-[0.75rem] font-mono mt-2">{item.place}</p>
+                                        )}
+                                        {item.focus && (
+                                            <p className="text-[#8b9290] text-[0.75rem] font-mono">Focus: {item.focus}</p>
+                                        )}
                                     </div>
                                 </div>
                             ))}

@@ -11,6 +11,7 @@ import Lenis from "lenis";
 import './components/components.css'
 
 import CustomCursor from './components/CustomCursor'
+import Top_Bar from "./components/Top_Bar";
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
@@ -48,13 +49,16 @@ const App = () => {
       lenis.destroy();
     };
   }, []);
-  
+
   return (
     <MotionConfig reducedMotion="user">
       <div className="site-shell">
 
         {/* Custom chartreuse dot cursor (pointer-fine devices only) */}
         <CustomCursor />
+
+        {/* Top bar (for fast contact details) */}
+        <Top_Bar />
 
         {/* Sticky navigation bar */}
         <Navbar />

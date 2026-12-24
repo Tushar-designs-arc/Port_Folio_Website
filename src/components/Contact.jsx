@@ -72,7 +72,7 @@ const Contact2 = () => {
                     <span className="v2-accent-line" />
 
                     <p className="muted mt-7 max-w-lg leading-relaxed text-[1.05rem]">
-                        Open to internship opportunities, collaborations & interesting projects. Send me a message and I’ll get back to you as soon as possible.
+                        I'm open to internship opportunities, collaborations, and interesting projects. Send me a message, and I’ll respond as soon as possible.
                     </p>
 
                     <div className="links">
@@ -140,7 +140,7 @@ const Contact2 = () => {
                                 name="name"
                                 value={form.name}
                                 onChange={update}
-                                placeholder="Tushar Saini"
+                                placeholder="Your name"
                                 autoComplete="name"
                                 className="v2-input focus-ring"
                             />

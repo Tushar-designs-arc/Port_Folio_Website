@@ -17,17 +17,8 @@ const experience = [
         period: "2024 – 2026 · TIPS-G Alwar (RNS IT-Solutions)",
         points: [
             "Completed intensive practical training in core web development, version control (Git/GitHub), data structures, and MERN stack engineering.",
-            "Collaborated with cross-functional teams under industry experts to build, optimize, and secure client and institutional web applications.",
+            "Collaborated with cross-functional teams under the guidance of industry professionals to build, optimize, and secure client and institutional web applications.",
             "Implemented advanced features including EmailJS integrations, Docker-ready code structures, and Google AI Studio API integrations with RAG architecture.",
-        ],
-        active: true,
-    },
-    {
-        title: "Open to Internships",
-        period: "Sept. 2026 – Present · Actively Seeking",
-        points: [
-            "Seeking opportunities to contribute to real-world projects, enhance skills, and gain practical experience in software development.",
-            "Open to internships in web development, software engineering, and related fields to apply knowledge and learn from industry professionals.",
         ],
         active: true,
     },
@@ -35,25 +26,19 @@ const experience = [
 
 const education = [
     {
-        title: "Senior Secondary Education",
-        desc: "12th - Science (PCB)",
+        title: "Science Stream (PCB)",
+        desc: "Class 12 — 77%",
         place: "Alwar, Rajasthan",
         period: "Completion: April 2024",
         active: true,
     },
     {
-        title: "Higher Education",
-        // subtitle: "BCA · Software Development",
+        title: "College",
+        // desc: "Software Development",
         desc: "Bachelor of Computer Applications (BCA)",
         place: "Manipal University Jaipur • 2024 – 2027",
-        focus: "Computer Applications, Software Engineering, Database Systems, Data Structures & Algorithms.",
-        active: true,
-    },
-    {
-        title: "Master's Degree (Planned)",
-        place: "Advancing specialisation in software engineering",
-        period: "TBD",
-        active: false,
+        focus: "Computer Applications, Software Engineering, Database Systems, Data Structures and Algorithms.",
+        active: false, // false if not completed yet
     },
 ];
 

@@ -62,7 +62,7 @@ export default function Hero() {
                             variants={rise}
                             className="max-w-2xl text-base sm:text-lg text-[#a0a6a4] leading-relaxed mb-8"
                         >
-                            Full-Stack Web Developer with hands-on work experience in React, Node.js, Express, and MongoDB (Compass & Atlas). I focus on creating well structured APIs, responsive interfaces, and practical products that solve real problems.
+                            I’m a full-stack MERN developer with hands-on experience building web applications with React.js, Node.js, Express.js, and MongoDB. I focus on creating well-structured APIs, responsive interfaces, and practical products that solve real problems.
                         </motion.p>
 
                         {/* Rounded Pill CTA Buttons */}

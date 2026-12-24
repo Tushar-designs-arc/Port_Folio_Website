@@ -16,7 +16,7 @@ const certifs = [
         year: "Jun. 2026",
         image: certImg_1,
         description:
-            "A professional 2 years hands-on experience software development program covering core programming, full-stack web development (React.js, Tailwind CSS, Node.js, Express.js, MongoDB, Authentication, Collaboration, and Deployment) with real-world client projects.",
+            "A 2-year hands-on software development training program covering core programming, full-stack web development (fundamentals of programming, HTML5, CSS3, Bootstrap, React.js, Tailwind CSS, Node.js, Express.js, MongoDB), authentication and authorization, REST API development and testing, debugging, team collaboration, and deployment through real-world client projects.",
     },
     {
         sr: "02",
@@ -25,16 +25,16 @@ const certifs = [
         year: "Mar. 2026",
         image: certImg_2,
         description:
-            "A generative AI course focusing on practical prompt engineering, mastering AI tools & platforms for image & video genration, content writing, video editing, vibe coding, and using AI platforms for research & study purposes.",
+            "A generative AI course covering prompt engineering, AI-assisted coding, practical applications of AI tools for image & video generation, content creation, and research workflows.",
     },
     {
         sr: "03",
-        name: "Git & GitHub Version Control",
+        name: "Git and GitHub Version Control",
         organization: "Issued by CodeChef",
         year: "Jan. 2026",
         image: certImg_3,
         description:
-            "A comprehensive course of version control systems, covering Git & GitHub fundamentals and workflows, repositories, commits, command-line workflows, branching, merging, managing team projects and resolving merge conflicts, pull requests, cloning & forking, stack, rebase, cherry-picking commits, leveraging GitHub for project hosting and collaborative software development.",
+            "A comprehensive course on version control systems (VCS) covering Git and GitHub fundamentals, repositories, commits, command-line workflows, branching, merging, conflict resolution, pull requests, cloning, forking, stashing, rebasing, cherry-picking, and collaborative project hosting.",
     },
 ];
 
@@ -101,7 +101,7 @@ export default function Certificates() {
     }, [selected]);
 
     return (
-        <section id="certificates" className="section">
+        <section id="certifications" className="section">
             <div className="container">
                 {/* ── Heading ─────────────────────────────────── */}
                 <motion.div
@@ -110,8 +110,8 @@ export default function Certificates() {
                     viewport={{ once: true, amount: 0.2 }}
                     transition={{ duration: 0.5 }}
                 >
-                    <p className="eyebrow">[06] / Certificates</p>
-                    <h2 className="section-title">Certificates.</h2>
+                    <p className="eyebrow">[06] / Certifications</p>
+                    <h2 className="section-title">Certifications.</h2>
                     <span className="v2-accent-line" />
                 </motion.div>
 
@@ -228,7 +228,7 @@ export default function Certificates() {
                                         <p className="text-[#8b9290] text-sm font-mono">
                                             Drop your certificate image into<br />
                                             <span className="text-[#c7ea18]">src/assets/certs/</span><br />
-                                            and link it in Certificates2.jsx
+                                            and link it in Certificates.jsx
                                         </p>
                                     </div>
                                 )}

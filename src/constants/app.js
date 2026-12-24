@@ -4,6 +4,6 @@ export const navItems = [
   "Work",
   "Journey",
   "Interests",
-  "Certificates",
+  "Certifications",
   "Contact",
 ];

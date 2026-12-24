@@ -1,6 +1,7 @@
 import Project_1 from '../images/Project_1.png';
 import Project_2 from '../images/Project_2.png';
 import Project_3 from '../images/Project_3.png';
+import Project_4 from '../images/Project_4.png';
 import certImg_1 from '../images/certImg_1.jpeg';
 import certImg_2 from '../images/certImg_2.png';
 import certImg_3 from '../images/certImg_3.png';
@@ -36,8 +37,9 @@ export const profile = {
   firstName: 'Tushar',
   lastName: 'Saini',
   role: 'MERN Stack Developer',
+  status: 'Open for Internships',
   email: 'sainitushar322@gmail.com',
-  phone: '+91 - 94132 59479',
+  phone: '+91 94132 59479',
   // phone: '+91 - 98289 72741',
   location: 'Alwar, Rajasthan',
   image: profileImg,
@@ -47,7 +49,7 @@ export const profile = {
 
   social: {
     github: 'https://github.com/Tushar-designs-arc',
-    linkedin: 'https://www.linkedin.com/in/tushar-software-engineer/',
+    linkedin: 'https://www.linkedin.com/in/tushar-software-developer/',
   },
 };
 
@@ -57,7 +59,7 @@ export const navItems = [
   'Work',
   'Journey',
   'Interests',
-  'Certificates',
+  'Certifications',
   'Contact',
 ];
 
@@ -65,19 +67,19 @@ export const skillGroups = [
   ['Languages', ['Python (Basic)', 'JavaScript', 'C++']],
   ['Frontend', ['HTML', 'CSS', 'React.js', 'Tailwind CSS', 'Bootstrap']],
   ['Backend', ['Node.js', 'Express']],
-  ['Databases', ['MySQL (Basic)', 'MongoDB Compass', 'MongoDB Atlas']],
-  ['Tools & Platforms', ['Git', 'GitHub', 'VS Code', 'Postman', 'Notion', 'Figma']],
+  ['Databases', ['MySQL (Basic)', 'MongoDB Compass', 'MongoDB Atlas', 'Cloudinary']],
+  ['Tools & Platforms', ['Git', 'GitHub', 'VS Code', 'Postman', 'Notion', 'Figma', 'Vercel', 'Render', 'EmailJS']],
   [
     'Concepts',
-    ['Responsive Design', 'HTTP', 'REST API Development', 'CRUD Operations', 'API Integration', 'Database Design', 'Authentication & Validations'],
+    ['Responsive Design', 'HTTP', 'REST API Development', 'CRUD Operations', 'API Integration & Testing', 'Database Design', 'Authentication and Validations'],
   ],
 ];
 
 export const projects = [
   {
-    title: 'MovieVerse (Client-Side Application)',
-    category: "Movie Reviewing Platform (Full-Stack MERN Application)",
-    description: 'Developed a full-stack movie reviewing web application that allow users to browse movies, read community reviews, submit dynamic ratings or reports, and manage movie data via RESTful APIs. Used React and Tailwind CSS for frontend, Node.js/Express for backend server and using MongoDB Atlas for structured data management. In this project, I have worked on REST APIs, database models, authentication-related functionality, data management, and responsive user interfaces while following a structured full-stack architecture. The project also provided practical experience in integrating frontend and backend services and preparing a MERN application for production deployment. Final responsiveness improvements, APIs testing and deployment preparation are currently being completed, with the project being deployed to Vercel and Render for public access.',
+    title: 'MovieVerse (User-Facing Application)',
+    category: "Full-Stack Movie Discovery and Review Platform",
+    description: 'Engineered the client-side application of MovieVerse, a full-stack movie discovery and review platform that allows users to browse movies and explore community reviews. At the same time, authenticated users can submit ratings, write reviews, report inappropriate content, and manage their watchlists and favourites. Built responsive and interactive user interfaces using React.js and Tailwind CSS, integrating RESTful APIs with the Node.js and Express.js backend. Implemented JWT-based authentication, dynamic data fetching, and user interactions while utilizing MongoDB Atlas for data management and Cloudinary for image delivery. Integrated Nodemailer for OTP-based email verification and password recovery workflows, focusing on responsive design, seamless navigation, and a user-friendly browsing experience.',
     technologies: [
       'React.js',
       'Tailwind CSS',
@@ -85,23 +87,23 @@ export const projects = [
       'Express.js',
       'MongoDB Atlas',
       'Nodemailer',
+      'Cloudinary',
       'Vercel',
       'Render',
       'JWT Authentication',
       'Zod Validation',
-      'Cloudinary for Image Uploads',
     ],
 
-    image: Project_3,
-    // Replace these later with the actual project URLs.
+    image: Project_4,
+    // Project URLs.
     repo: 'https://github.com/Tushar-designs-arc',
     live: 'https://movieversefrontend.vercel.app/',
   },
 
   {
     title: 'MovieVerse (Admin Panel)',
-    category: "Movie Reviewing Platform (Full-Stack MERN Application)",
-    description: 'Developed a full-stack movie reviewing web application that allow users to browse movies, read community reviews, submit dynamic ratings or reports, and manage movie data via RESTful APIs. Used React and Tailwind CSS for frontend, Node.js/Express for backend server and using MongoDB Atlas for structured data management. In this project, I have worked on REST APIs, database models, authentication-related functionality, data management, and responsive user interfaces while following a structured full-stack architecture. The project also provided practical experience in integrating frontend and backend services and preparing a MERN application for production deployment. Final responsiveness improvements, APIs testing and deployment preparation are currently being completed, with the project being deployed to Vercel and Render for public access.',
+    category: "Full-Stack Movie Management and Moderation Platform",
+    description: 'Deployed the administrative panel of MovieVerse, providing a centralized dashboard for managing movie records, overseeing user-generated content, and reviewing reported community reviews. Implemented CRUD operations for movie management, report handling with review and resolution workflows, and secure admin-only access through JWT-based authentication and role-based authorization. Integrated Cloudinary for movie poster and banner uploads, Zod for request validation, and RESTful APIs using Node.js and Express.js. Utilized MongoDB Atlas for database management and React.js with Tailwind CSS to build responsive administrative interfaces.',
     technologies: [
       'React.js',
       'Tailwind CSS',
@@ -109,61 +111,62 @@ export const projects = [
       'Express.js',
       'MongoDB Atlas',
       'Nodemailer',
+      'Cloudinary',
       'Vercel',
       'Render',
       'JWT Authentication',
+      'Role-Based Authorization',
       'Zod Validation',
-      'Cloudinary for Image Uploads',
     ],
 
-    image: Project_2,
-    // Replace these later with the actual project URLs.
+    image: Project_3,
+    // Project URLs.
     repo: 'https://github.com/Tushar-designs-arc',
     live: 'https://movieverseadmin.vercel.app',
   },
 
   {
+    title: 'NexSkool (School Management ERP)',
+    category: "School Management ERP Platform (Backend & API Integration)",
+    //  ERP platform, under the mentorship of the lead developer during my Professional Software Development Training Program at TIPS-G Alwar (RNS IT-Solutions).
+    description: "Contributed to NexSkool, a live, commercial School Management ERP platform. As part of my professional Software Development Training Program at TIPS-G Alwar (RNS IT-Solutions), I contributed to NexSkool under the lead developer’s mentorship. Focused on backend and API integration for the Admin Panel and client modules. My responsibilities included integrating existing RESTful APIs and developing new APIs to support additional features. This role strengthened my skills in navigating production codebases, managing API integration and testing, and collaborating in a multi-role SaaS environment.",
+    technologies: [
+      'Node.js',
+      'Express.js',
+      'MongoDB',
+      'REST APIs',
+      'API Integration',
+      'Postman',
+      'Admin Panel',
+    ],
+
+    image: Project_2,
+    // Project URLs.
+    repo: 'https://github.com/Tushar-designs-arc',
+    live: 'https://www.nexskool.com/',
+  },
+
+  {
     title: 'Mokshika Water Purifier',
-    category: 'Client Business Website (Frontend React Application)',
-    description: 'Designed and delivered a production-ready business website for a water purifier service provider in collaboration with a trainer and another batchmate. The project focused primarily on creating a professional frontend presence for the business, including information about the company, services, location, and contact details. Designed the website\'s visual theme and overall interface while gaining practical experience in responsive web design and client-oriented requirements. Implemented EmailJS to enable contact-form submissions directly from the frontend without requiring a custom backend or Nodemailer. The completed website was deployed to Vercel with a custom domain and remains publicly accessible.',
+    category: 'Business Website (React Frontend Application)',
+    description: 'Designed and built a production-ready website for a water purifier service provider in collaboration with a trainer and another trainee. The project focused primarily on creating a professional frontend presence for the business, including information about the company, services, location, and contact details. Designed the website\'s visual theme and overall interface while gaining practical experience in responsive web design and client requirements. Implemented EmailJS to enable contact-form submissions directly from the frontend without requiring a custom backend or Nodemailer. The completed website was deployed to Vercel with a custom domain and remains publicly accessible.',
     technologies: [
       'React.js',
       'Tailwind CSS',
       'EmailJS',
       'Vercel'
     ],
+
     image: Project_1,
+    // Project URLs.
     repo: 'https://github.com/Tushar-designs-arc',
-    // repo: 'https://github.com/dheerajsharma29/Mokshika-Water-Purifier',    // Original repository
-    // repo: 'https://github.com/Tushar-designs-arc/Mokshika-Water-Purifier',   // Fork of the original repository
     live: 'https://www.mokshikawaterpurifier.co.in/',
   },
 
 ];
 
-export const certificates = [
-  {
-    sr: '01',
-    name: 'Full-Stack Web Development',
-    desc: 'Self-paced / Project-based',
-    year: '2025',
-    image: certImg_1,
-    description:
-      'Completed a comprehensive self-paced Full-Stack Web Development program covering the MERN stack (MongoDB, Express.js, React.js, Node.js). The curriculum included building RESTful APIs, designing responsive UIs with Tailwind CSS, and deploying full-stack applications.',
-  },
-  {
-    sr: '02',
-    name: 'Data Structures & Algorithms',
-    desc: 'Coursework',
-    year: '2025',
-    image: certImg_2,
-    description:
-      'Completed university coursework in Data Structures & Algorithms as part of the Computer Science undergraduate program at Manipal University Jaipur. Topics covered included arrays, linked lists, trees, graphs, sorting algorithms, and dynamic programming.',
-  },
-];
-
 export const interests = [
-  "Exploring New Technologies — I enjoy learning unfamiliar tools, concepts and understanding how they work.",
+  "Exploring New Technologies — I enjoy learning about unfamiliar tools and concepts and understanding how they work.",
   "Building Products — I like turning new ideas and concepts into useful, working applications.",
   "Growing Through Projects — Every project gives me an opportunity to improve my technical skills and become a better developer.",
 ];

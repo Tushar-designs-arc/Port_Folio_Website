@@ -16,7 +16,7 @@ export default function Work2() {
                     transition={{ duration: 0.5 }}
                 >
                     <div>
-                        <p className="eyebrow">[04] / Projects that I developed with my skills</p>
+                        <p className="eyebrow">[03] / Selected Projects</p>
                         <h2 className="section-title">Projects.</h2>
                         <span className="v2-accent-line" />
                     </div>

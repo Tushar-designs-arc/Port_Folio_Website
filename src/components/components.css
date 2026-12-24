@@ -985,12 +985,6 @@ textarea.v2-input {
   box-shadow: 0 4px 20px rgba(199, 234, 24, 0.3);
 }
 
-@media (max-width: 1024px) {
-  .top-bar {
-    display: none;
-  }
-}
-
 /* Mobile responsive refinements */
 @media (max-width: 767px) {
   .v2-w3-list {
